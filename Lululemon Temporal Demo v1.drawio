@@ -1,0 +1,58 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Page-1" id="ffnTYmiMbpqQW-759Cu_">
+    <mxGraphModel dx="1360" dy="1030" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-1" value="Lululemon Webpage" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="70" width="330" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-2" value="Customer" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="80" y="70" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-6" value="" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="v-qtV1K7sF4H52LqF5Bd-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="640" as="sourcePoint" />
+            <mxPoint x="325" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-8" value="" style="swimlane;startSize=0;" vertex="1" parent="1">
+          <mxGeometry x="360" y="400" width="170" height="200" as="geometry" />
+        </mxCell>
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-7" value="Lululemon Back End" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="v-qtV1K7sF4H52LqF5Bd-8">
+          <mxGeometry x="-240" y="-20" width="420" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-13" value="Order Service" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="v-qtV1K7sF4H52LqF5Bd-8">
+          <mxGeometry x="50" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-14" value="Inventory Management Service" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="v-qtV1K7sF4H52LqF5Bd-8">
+          <mxGeometry x="-80" y="140" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-15" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="v-qtV1K7sF4H52LqF5Bd-8" target="v-qtV1K7sF4H52LqF5Bd-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="110" y="140" as="sourcePoint" />
+            <mxPoint x="160" y="90" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-10" value="Temporal Cloud&lt;div&gt;&lt;br&gt;&lt;/div&gt;&lt;div&gt;(Maintain workflow state and event history --&amp;nbsp; SAAS owned by Temporal)&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="570" y="380" width="120" height="230" as="geometry" />
+        </mxCell>
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-9" value="Temporal Workers (Execute Workflow and Activities)" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="410" y="390" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-12" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.007;entryY=0.181;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="v-qtV1K7sF4H52LqF5Bd-9" target="v-qtV1K7sF4H52LqF5Bd-10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="410" y="390" as="sourcePoint" />
+            <mxPoint x="460" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="v-qtV1K7sF4H52LqF5Bd-16" value="" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" edge="1" parent="1" source="v-qtV1K7sF4H52LqF5Bd-14" target="v-qtV1K7sF4H52LqF5Bd-9">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="540" y="390" as="sourcePoint" />
+            <mxPoint x="590" y="340" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
